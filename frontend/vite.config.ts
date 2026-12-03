@@ -32,6 +32,10 @@ export default defineConfig({
           });
         },
       },
+      "/daytrader": {
+        target: "http://localhost:9082", // Liberty (confira a porta no server.xml)
+        autoRewrite: true, // reescreve o host/porta do header Location nos redirects do legado
+      },
     },
   },
 });
